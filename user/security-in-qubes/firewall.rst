@@ -214,7 +214,7 @@ Consider the following example. ``mytcp-service`` qube has a TCP service running
 
   .. code:: text
 
-        qubes.ConnectTCP * untrusted @default allow target=mytcp-service
+        qubes.ConnectTCP +444 untrusted @default allow target=mytcp-service
 
 
 
@@ -248,7 +248,7 @@ Consider now the case where someone prefers to specify the destination qube and 
 
 .. code:: text
 
-      qubes.ConnectTCP * untrusted mytcp-service allow
+      qubes.ConnectTCP +444 untrusted mytcp-service allow
 
 
 
