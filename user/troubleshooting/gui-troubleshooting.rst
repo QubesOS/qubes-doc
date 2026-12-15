@@ -72,6 +72,30 @@ If the service is in a failed state, you should see some messages on why it fail
 
 Another helpful place to look into is ``/home/user/.xsession-errors``, which may also contain some hints what is wrong.
 
+Arch Linux: no applications start after installing a package that needs Vulkan
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+
+Some Arch Linux packages, for example ``zed`` or ``steam``, depend on ``vulkan-driver``. Several packages provide it, and pacman offers ``nvidia-utils``, the proprietary NVIDIA driver, as the default choice. Once ``nvidia-utils`` is installed in a template, Xorg no longer starts in the qubes based on it: ``qubes-gui-agent`` fails with ``Xorg exited in the meantime, aborting`` and no applications can be launched. See `issue #10763 <https://github.com/QubesOS/qubes-issues/issues/10763>`__.
+
+To avoid this, install ``vulkan-swrast``, a software Vulkan driver, in the same command as the package that needs Vulkan:
+
+.. code:: console
+
+      [user@archlinux ~] $ sudo pacman -S zed vulkan-swrast
+
+
+Alternatively, when pacman asks which provider of ``vulkan-driver`` to install, choose ``vulkan-swrast`` instead of the default.
+
+If ``nvidia-utils`` is already installed in the template, you can fix it from dom0 without the GUI, by installing ``vulkan-swrast`` and then removing ``nvidia-utils``:
+
+.. code:: console
+
+      [user@dom0 ~] $ qvm-run --pass-io --user root <template> 'pacman -S --noconfirm vulkan-swrast && pacman -R --noconfirm nvidia-utils'
+
+
+Then shut down the template and restart the qubes based on it. Packages that need Vulkan stay installed, because ``vulkan-swrast`` now provides ``vulkan-driver``.
+
 Disable audited messages
 ^^^^^^^^^^^^^^^^^^^^^^^^
 
