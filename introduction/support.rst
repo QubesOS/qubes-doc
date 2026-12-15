@@ -93,11 +93,11 @@ Be polite and respectful
 
 Remember, no one here is under any obligation to reply to you. Think about your readers. Most of them are coming home after a long, hard day at work. The last thing they need is someone’s temper tantrum. If you are rude and disrespectful, you are very likely to be ignored.
 
-Be concise
-^^^^^^^^^^
+Write clearly and concisely
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 
-Include only essential information. Most of your readers lead busy lives and have precious little time. We *want* to spend some of that time helping you, if we can. But if you ramble, it will be easier to skip over you and help someone else who gets right to the point.
+Write in a way that's easy to read and understand, and include only essential information. Most of your readers lead busy lives and have precious little time. We *want* to spend some of that time helping you, if we can. But if you ramble, it will be easier to skip over you and help someone else who gets right to the point. AI-generated text is often far too verbose and is often written in a style that is very difficult for humans to read and understand.
 
 Help us help you
 ^^^^^^^^^^^^^^^^

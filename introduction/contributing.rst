@@ -80,6 +80,8 @@ If you use generative AI in your contributions, you must disclose this at the ti
 
 All contributions to the Qubes OS Project are carefully reviewed by humans to evaluate whether they meet the project's standards. Generative AI allows potential contributors to generate large amounts of content quickly and at near-zero cost. If these contributions are of high quality, they will be welcome. Unfortunately, however, they are often of low quality, in which case it is easy for even a single GenAI-assisted contributor to overwhelm the entire project's human review capacity.
 
+All human-facing communication (i.e., text intended to be read by humans) should be written in a way that is easy for humans to read and understand in a timely manner. AI-generated text is often far too verbose and is often written in a style that is very difficult for humans to read and understand. 
+
 Regardless of how your content was created, you will be considered the fully-accountable author of that content, and you are responsible for reviewing & fixing such output before submitting it.
 
 This policy applies to every way in which you may contribute to, or interact with, the project, including (but not limited to) code, patches, packages, issue tracking, reporting security issues, documentation, artwork, discussion forums, mailing lists, social media, chat, and email.
