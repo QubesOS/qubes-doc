@@ -237,6 +237,16 @@ Python-specific guidelines
 
 - Please follow the guidelines `here <https://peps.python.org/pep-0008/>`__, unless they were in conflict with what is written on this page.
 
+- Prefer `Sphinx info field lists <https://www.sphinx-doc.org/en/master/usage/domains/python.html#info-field-lists>`__ in Python docstrings. Use ``:param TYPE NAME:`` for parameters and ``:return:`` and ``:rtype:`` for return values where applicable.
+
+   .. code-block:: rst
+
+      :param float timeout: Maximum time to wait, in seconds.
+      :return: Whether the operation finished before the timeout.
+      :rtype: bool
+
+- Use roles such as ``:class:`` and ``:meth:`` to reference Python objects when Python is the default Sphinx domain. Include the ``py:`` prefix, as in ``:py:class:``, when the project or document selects a different default domain.
+
 
 
 C and C++ specific guidelines
