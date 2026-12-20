@@ -7,7 +7,7 @@ Unit and Integration Tests
 --------------------------
 
 
-Starting with Qubes R3 we use `python unittest <https://docs.python.org/3/library/unittest.html>`__ to perform automatic tests of Qubes OS. Despite the name, we use it for both `unit tests <https://en.wikipedia.org/wiki/Unit_tests>`__ and `integration tests <https://en.wikipedia.org/wiki/Integration_tests>`__. The main purpose is, of course, to deliver much more stable releases.
+Starting with Qubes R3 we use `python unittest <https://docs.python.org/3/library/unittest.html>`__ to write automatic tests of Qubes OS. Despite the name, we use it for both `unit tests <https://en.wikipedia.org/wiki/Unit_tests>`__ and `integration tests <https://en.wikipedia.org/wiki/Integration_tests>`__. The main purpose is, of course, to deliver much more stable releases. Since Qubes R4.4, the tests run with `pytest <https://docs.pytest.org/>`__.
 
 The integration tests must be run in dom0, but some unit tests can run inside a VM as well.
 
@@ -26,6 +26,37 @@ First you need to build all packages that you want to test. Please do not mix br
 For testing you’ll have to stop the ``qubesd`` service as the tests will use its own custom variant of the service: ``sudo systemctl stop qubesd``
 
 Don’t forget to start it after testing again.
+
+Running the tests with pytest (R4.4 and later)
+""""""""""""""""""""""""""""""""""""""""""""""
+
+To run the tests of one module:
+
+``sudo -E python3 -m pytest -v --pyargs qubes.tests.integ.basic``
+
+``--pyargs`` makes pytest take Python module names instead of file paths. You can give several modules.
+
+To run all the tests:
+
+``sudo -E python3 -m pytest -v -o python_files='*.py' --pyargs qubes.tests``
+
+By default, pytest only looks for tests in files named ``test_*.py``. The ``-o python_files='*.py'`` option makes it look in every file.
+
+To run only some tests, use ``-k`` with a part of their names, or give the name of a test after ``::``. The tests for each template are in classes named after the template, like ``VmNetworking_debian-13-xfce``:
+
+.. code:: console
+
+      [user@dom0 ~]$ sudo -E python3 -m pytest -v --pyargs qubes.tests.integ.network -k debian-13
+      [user@dom0 ~]$ sudo -E python3 -m pytest -v --pyargs qubes.tests.integ.basic::TC_00_Basic::test_000_qubes_create
+
+Add ``--collect-only -q`` to list the tests without running them, and ``--junitxml=FILE`` to save the results as JUnit XML.
+
+The first ``Ctrl-C`` stops the run after the current test and its cleanup. A second ``Ctrl-C`` interrupts the current test.
+
+pytest refuses to run the integration tests while ``qubesd`` runs (see ``QUBES_TEST_ALLOW_RUNNING_ALONG_QUBESD`` below).
+
+Running the tests with the unittest runner (R4.3 and earlier)
+"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 
 To start testing you can then use the standard python unittest runner:
 
@@ -178,7 +209,11 @@ Assuming you cloned the ``qubes-builder`` repository to your home directory insi
       $ ./run-tests
 
 
-To run only the tests related to e.g. ``lvm``, you may use:
+``./run-tests`` passes its arguments to pytest. To run only the tests related to e.g. ``lvm``, you may use:
+
+``./run-tests -v -k lvm``
+
+On R4.3 and earlier, ``./run-tests`` uses the unittest runner instead:
 
 ``./run-tests -v $(python3 -m qubes.tests.run -l | grep lvm)``
 
@@ -198,7 +233,9 @@ Test runs can be altered using environment variables:
 
 - ``QUBES_TEST_TEMPLATES`` - space separated list of templates to run tests on; if not set, all installed templates are tested
 
-- ``QUBES_TEST_LOAD_ALL`` - load all tests (including tests for all templates) when relevant test modules are imported; this needs to be set for test runners not supporting `load_tests protocol <https://docs.python.org/3/library/unittest.html#load-tests-protocol>`__
+- ``QUBES_TEST_LOAD_ALL`` - load all tests (including tests for all templates) when relevant test modules are imported; this needs to be set for test runners not supporting `load_tests protocol <https://docs.python.org/3/library/unittest.html#load-tests-protocol>`__; pytest sets it itself in dom0
+
+- ``QUBES_TEST_ALLOW_RUNNING_ALONG_QUBESD`` - with pytest, run the integration tests even while ``qubesd`` runs; this is dangerous and will result in an inconsistent system state
 
 
 
@@ -206,7 +243,7 @@ Adding a new test to core-admin
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 
-After adding a new unit test to `core-admin/qubes/tests <https://github.com/QubesOS/qubes-core-admin/tree/master/qubes/tests>`__ you’ll have to include it in `core-admin/qubes/tests/__init__.py <https://github.com/QubesOS/qubes-core-admin/tree/master/qubes/tests/__init__.py>`__
+After adding a new unit test to `core-admin/qubes/tests <https://github.com/QubesOS/qubes-core-admin/tree/master/qubes/tests>`__ you’ll have to include it in `core-admin/qubes/tests/__init__.py <https://github.com/QubesOS/qubes-core-admin/tree/master/qubes/tests/__init__.py>`__. pytest does not use this list, so this is only needed for the unittest runner (R4.3 and earlier).
 
 Editing ``__init__.py``
 ^^^^^^^^^^^^^^^^^^^^^^^
