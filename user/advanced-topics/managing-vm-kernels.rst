@@ -378,7 +378,7 @@ Then shutdown the VM.
 
 - If you require ``PVH`` mode, install ``grub2-xen-pvh`` in dom0 and change the kernel to ``pvgrub2-pvh``.
 
-- To install ``grub2-xen-pvh`` run the command ``sudo qubes-dom0-update pvgrub2-pvh`` in dom0.
+- To install ``grub2-xen-pvh`` run the command ``sudo qubes-dom0-update grub2-xen-pvh`` in dom0.
 
 
 
@@ -422,7 +422,7 @@ Depends on ``Virtualization`` mode setting:
 
 - ``Virtualization`` mode ``PV``: Possible, however use of ``Virtualization`` mode ``PV`` is discouraged for security purposes.
 
-  - If you require ``Virtualization`` mode ``PV``, install ``grub2-xen-pvh`` in dom0. This can be done by running command ``sudo qubes-dom0-update pvgrub2-pvh`` in dom0.
+  - If you require ``Virtualization`` mode ``PV``, install ``grub2-xen-pvh`` in dom0. This can be done by running command ``sudo qubes-dom0-update grub2-xen-pvh`` in dom0.
 
 
 
