@@ -17,12 +17,12 @@ These qubes, which are implemented as :term:`virtual machines (VMs) <vm>`, have 
 
 - **Purposes:** with a predefined set of one or many isolated applications, for personal or professional projects, to manage the :doc:`network stack </developer/system/networking>`, :doc:`the firewall </user/security-in-qubes/firewall>`, or to fulfill other user-defined purposes.
 
-- **Natures:** :doc:`full-fledged </user/advanced-topics/standalones-and-hvms>` or :doc:`stripped-down </introduction/getting-started/>` virtual machines based on popular operating systems, such as :doc:`Fedora </user/templates/fedora/fedora>`, :doc:`Debian </user/templates/debian/debian>`, and :doc:`Windows </user/templates/windows/index>`.
+- **Natures:** :doc:`full-fledged </user/advanced-topics/standalones-and-hvms>` or :ref:`stripped-down <introduction/getting-started:the basics>` virtual machines based on popular operating systems, such as :doc:`Fedora </user/templates/fedora/fedora>`, :doc:`Debian </user/templates/debian/debian>`, and :doc:`Windows </user/templates/windows/index>`.
 
-- **Levels of trust:** from complete to non-existent. All windows are displayed in a unified desktop environment with :doc:`unforgeable colored window borders </introduction/getting-started>` so that different security levels are easily identifiable.
+- **Levels of trust:** from complete to non-existent. All windows are displayed in a unified desktop environment with :ref:`unforgeable colored window borders <introduction/getting-started:color & security>` so that different security levels are easily identifiable.
 
 .. image:: /attachment/site/qubes-trust-level-architecture.png
-   :alt: Qubes system diagram
+   :alt: Diagram showing Qubes OS components with color-coded boxes depicting their trust level and connections indicating their relationships
 
 .. note::
 
@@ -40,8 +40,8 @@ Template system
 Multiple operating systems
    Use multiple operating systems at the same time, including :doc:`Fedora </user/templates/fedora/fedora>`, :doc:`Debian </user/templates/debian/debian/>`, and :doc:`Windows </user/templates/windows/index>`
 
-:term:`Disposables <disposable>`
-   Create :doc:`disposables </user/how-to-guides/how-to-use-disposables>` on the fly that self-destruct when shut down.
+Disposables
+   Create :term:`disposables <disposable>` on the fly that :doc:`self-destruct when shut down </user/how-to-guides/how-to-use-disposables>`.
 
 Whonix integration
    Run `Tor <https://www.torproject.org/>`__ securely system-wide using `Whonix with Qubes <https://www.whonix.org/wiki/Qubes>`__.
@@ -56,7 +56,7 @@ CTAP proxy
    Operate :doc:`Qubes CTAP proxy </user/security-in-qubes/ctap-proxy>` to use your two-factor authentication devices without exposing your web browser to the full USB stack.
 
 Open-source
-   Users are free to use, copy, and modify Qubes OS and :doc:`are encouraged to do so! </introduction/contributing>`
+   Users are free to use, copy, and modify Qubes OS and :doc:`are encouraged to do so </introduction/contributing>`!
 
 .. note::
 
@@ -86,7 +86,7 @@ and it gives us sophisticated tools for securely managing our activities
 and data across these compartments.
 
 .. image:: /attachment/doc/r4.3/qube-manager.png
-   :alt: Qube manager
+   :alt: Screenshot of the Qubes Manager window listing qubes and their status, with controls for managing them.
    :width: 100%
 
 Qubes allows you to compartmentalize your digital life
@@ -108,7 +108,7 @@ designed Qubes under the assumption that they **will** be exploited.
 It's only a matter of time until the next zero-day attack.
 
 In light of this sobering reality, Qubes takes an eminently practical
-approach: confine, control, and contain the damage. It allows you to keep
+approach: *confine*, *control*, and *contain* the damage. It allows you to keep
 valuable data separate from risky activities, preventing
 cross-contamination. This means you can do everything on the same
 physical computer without having to worry about a single successful
@@ -116,7 +116,7 @@ cyberattack taking down your entire digital life in one fell swoop. In
 fact, Qubes has `distinct advantages over physical air gaps <https://invisiblethingslab.com/resources/2014/Software_compartmentalization_vs_physical_separation.pdf>`__.
 
 .. image:: /attachment/site/qubes-partition-data-flows.jpg
-   :alt: Compartmentalization example
+   :alt: Compartmentalization example illustrating typical data transfers between Qubes OS security domains, with arrows showing information moving between qubes at different trust levels.
 
 Made to support vulnerable users and power users alike
 ------------------------------------------------------
@@ -128,7 +128,7 @@ that people make mistakes, and it allows you to protect yourself from your
 own mistakes. It's a place where you can click on links, open attachments,
 plug in devices, and install software free from worry. It's a place where
 **you** have control over your software, not the other way around.
-(See some :doc:`examples of how different types of users organize their qubes </user/how-to-guides/how-to-organize-your-qubes>`.)
+
 
 Qubes is also powerful. Organizations like the `Freedom of the Press Foundation <https://securedrop.org/news/piloting-securedrop-workstation-qubes-os>`__,
 `Mullvad <https://x.com/mullvadnet/status/631010362083643392>`__,
@@ -145,8 +145,11 @@ software, because the fundamental operating system that constitutes the
 core infrastructure of our digital lives **must** be free and
 open-source in order to be trustworthy.
 
+With the help of some :doc:`examples of how different types of users organize their qubes </user/how-to-guides/how-to-organize-your-qubes>` you can explore and decide for
+yourself how Qubes OS best reflects your life.
+
 .. image:: /attachment/doc/r4.0-snapshot12.png
-   :alt: Qubes desktop screenshot
+   :alt: Qubes OS desktop screenshot showing the Xfce environment.
 
 Qubes OS at a glance
 --------------------
@@ -167,6 +170,6 @@ presentation.
 
 - If you’re a current or potential Qubes user, you may want to check out the :doc:`documentation </index>` and the :ref:`user FAQ <introduction/faq:users>`.
 - If you’re a developer, there’s dedicated :ref:`index:Developer Documentation` and a :ref:`developer FAQ <introduction/faq:developers>` just for you.
-- Ready to give Qubes a try? Head on over to the `downloads page <https://www.qubes-os.org/downloads/>`__, and read the :doc:`Installation guide </user/downloading-installing-upgrading/installation-guide>`.
+- Ready to give Qubes a try? Head on over to the `downloads page <https://www.qubes-os.org/downloads/>`__, and read the :doc:`/user/downloading-installing-upgrading/installation-guide/`.
 - Need help, or just want to join the conversation? Learn more about :doc:`help, support, the mailing lists, and the forum </introduction/support>`.
 
