@@ -2,6 +2,32 @@
 Video tours
 ===========
 
+Qubes OS Summit 2026
+--------------------
+
+
+Watch all recorded talks from Qubes `OS Summit 2026 <https://media.ccc.de/c/qubesos26>`__, which took place 30.10-1.11, 2026 in Berlin, Germany.
+
+
+Qubes OS Summit 2025
+--------------------
+
+
+Watch all recorded talks from Qubes OS Summit 2025, which took place September 26-28, 2025 in Berlin, Germany.
+
+
+.. generalvid:: https://www.youtube.com/playlist?list=PLuISieMwVBpJI7QKSiC6ZiHSpkFQHf64F
+                :height: 315
+                :width: 560
+                :align: left
+
+
+.. generalvid:: https://www.youtube.com/playlist?list=PLuISieMwVBpLns-3Lcw2MqLCkQ78r-ZdO
+                :height: 315
+                :width: 560
+                :align: left
+
+
 
 Qubes OS Summit 2022
 --------------------
@@ -46,11 +72,11 @@ Micah Lee presents "Qubes OS: The Operating System That Can Protect You Even If 
 
 ----
 
-
 .. generalvid:: https://livestream.com/accounts/9197973/events/8286152/videos/178431606/player?autoPlay=false
                 :height: 315
                 :width: 560
                 :align: left
+
 
 Explaining Computers presents "Qubes OS: Security Oriented Operating System"
 ----------------------------------------------------------------------------
