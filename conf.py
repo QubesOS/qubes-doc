@@ -6,6 +6,7 @@ from pathlib import Path
 
 # Append the path to custom extensions
 sys.path.append(str(Path('_ext').resolve()))
+import color_text
 
 # For the full list of options, see the documentation:
 # https://www.sphinx-doc.org/en/master/usage/configuration.html
@@ -38,6 +39,7 @@ extensions = [
   'sphinxext.opengraph', # Add Open Graph meta tags for social media sharing
   'youtube_frame', # Embed YouTube videos
   'last_edition',
+  'color_text',
 ]
 
 # Redirects for specific URLs as fall back
