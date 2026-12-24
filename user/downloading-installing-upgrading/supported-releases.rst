@@ -121,7 +121,7 @@ It is the responsibility of each distribution to clearly notify its users in adv
      - Debian
    * - Release 4.3
      - 44
-     - 13
+     - 13, 14
 
 
 Note on Debian support
