@@ -176,6 +176,28 @@ Debian also has three Qubes VM testing repositories (where ``*`` denotes the Deb
 
 To enable or disable any of these repos permanently, uncomment the corresponding ``deb`` line in :file:`/etc/apt/sources.list.d/qubes-r4.list`.
 
+Arch Linux
+^^^^^^^^^^
+
+The ``qubes-vm-repo`` package provides a disabled configuration file for the Qubes ``current-testing`` repository. To enable it, create a symbolic link in :file:`/etc/pacman.d/`:
+
+.. code:: console
+
+      $ sudo ln -s 85-qubes-current-testing.conf.disabled /etc/pacman.d/85-qubes-current-testing.conf
+
+Run a full system upgrade. This may also install other Qubes testing updates.
+
+.. code:: console
+
+      $ sudo pacman -Syu
+
+If you enabled the repository for this test, remove the symbolic link afterwards to stop receiving testing updates. This leaves any installed testing packages in place.
+
+.. code:: console
+
+      $ sudo unlink /etc/pacman.d/85-qubes-current-testing.conf
+
+
 Standalones
 ^^^^^^^^^^^
 
