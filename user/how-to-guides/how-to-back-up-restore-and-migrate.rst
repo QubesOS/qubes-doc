@@ -26,6 +26,8 @@ When backing up dom0 using the Qubes backup tool (explained below), only the hom
 
 To restore these files, move them from the restored directory in dom0’s home back to their appropriate locations in ``/etc/``. Please note that any packages installed via the package manager in dom0 will not be backed up. Such packages will have to be reinstalled through the package manager when restoring on a fresh installation.
 
+A dom0 backup does not save inode flags, such as the immutable flag set with ``chattr +i``, so set them again on the restored files if you still need them.
+
 Creating a backup
 -----------------
 
