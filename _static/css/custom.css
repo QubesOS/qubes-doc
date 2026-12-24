@@ -1,3 +1,26 @@
+:root {
+    --gray-200: #e5e7eb;
+    --gray-300: #d1d5db;
+    --neutral-50: #fafafa;
+    --neutral-100: #f5f5f5;
+    --neutral-200: #e5e5e5;
+    --neutral-400: #a3a3a3;
+    --red-400: #f87171;
+    --red-600: #dc2626;
+    --orange-100: #ffedd5;
+    --orange-300: #fdba74;
+    --yellow-50: #fefce8;
+    --green-200: #bbf7d0;
+    --green-500: #22c55e;
+    --blue-50: #eff6ff;
+    --blue-100: #dbeafe;
+    --blue-200: #bfdbfe;
+    --blue-300: #93c5fd;
+    --blue-500: #3b82f6;
+    --blue-900: #1e3a8a;
+    --yellow-400: #facc15;
+}
+
 .wy-menu.wy-menu-vertical a.reference.external::after {
   /* \00a0 = no break space */
   content: "\00a0\f08e";
