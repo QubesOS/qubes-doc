@@ -243,7 +243,7 @@ Adding a new test to core-admin
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 
-After adding a new unit test to `core-admin/qubes/tests <https://github.com/QubesOS/qubes-core-admin/tree/master/qubes/tests>`__ you’ll have to include it in `core-admin/qubes/tests/__init__.py <https://github.com/QubesOS/qubes-core-admin/tree/master/qubes/tests/__init__.py>`__. pytest does not use this list, so this is only needed for the unittest runner (R4.3 and earlier).
+After adding a new unit test to :py:mod:`core-admin:qubes.tests` you’ll have to include it in `core-admin/qubes/tests/__init__.py <https://github.com/QubesOS/qubes-core-admin/tree/master/qubes/tests/__init__.py>`__. pytest does not use this list, so this is only needed for the unittest runner (R4.3 and earlier).
 
 Editing ``__init__.py``
 ^^^^^^^^^^^^^^^^^^^^^^^
