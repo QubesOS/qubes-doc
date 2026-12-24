@@ -166,7 +166,7 @@ To enable or disable any of these repos permanently, change the corresponding ``
 Debian
 ^^^^^^
 
-Debian also has three Qubes VM testing repositories (where ``*`` denotes the Debian codename, i.e. "|debian-codename|"):
+Debian also has three Qubes VM testing repositories (where ``*`` denotes the Debian codename, i.e. "forky"):
 
 - ``*-testing`` – testing packages that will eventually land in the stable (``current``) repository
 
