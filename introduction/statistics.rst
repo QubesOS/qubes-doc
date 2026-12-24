@@ -28,7 +28,9 @@ How is the userbase estimated?
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 
-We simply count the number of unique IPv4 addresses that connect to the Qubes update servers each month (except for Tor connections; see :ref:`introduction/statistics:how are tor users counted?`). (**Note:** Users who have manually configured their systems to bypass the metalink and connect directly to a mirror are not counted.)
+We simply count the number of unique IPv4 addresses that connect to the Qubes update servers each month except for :ref:`Tor connections <introduction/statistics:how are tor users counted?>`.
+
+.. note:: Users who have manually configured their systems to bypass the metalink and connect directly to a mirror are not counted.
 
 How are Tor users counted?
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -66,4 +68,4 @@ Where can I find the raw data and source code?
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 
-The raw data is available `here <https://tools.qubes-os.org/counter/stats.json>`__. (This does not include any personally-identifying user data.) Please note that the format of this data is not documented and may change any time if the developers feel the need to include something else. The source code is available `here <https://github.com/woju/qubes-stats>`__.
+The `raw data <https://tools.qubes-os.org/counter/stats.json>`__ does not include any personally-identifying user data. Please note that the format of this data is not documented and may change any time if the developers feel the need to include something else. The source code is available `on GitHub <https://github.com/woju/qubes-stats>`__.
