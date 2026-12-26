@@ -49,7 +49,7 @@ You can also change your default login manager (lightdm) to the new KDE default:
 
   .. code:: kconfig
 
-        [XDisplay]
+        [X11]
         ServerArguments=-nolisten tcp -background none
 
 
