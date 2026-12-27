@@ -3,7 +3,11 @@ Debian templates
 ================
 
 
-The Debian :term:`template` is an officially :ref:`supported <user/downloading-installing-upgrading/supported-releases:templates>` template in Qubes OS. The Current version is Debian |debian-version| (“|debian-codename|”). It is available in 3 versions - ``debian-13-xfce``, the default Debian template with the Xfce desktop environment; ``debian-13``, an alternative Debian template with the GNOME desktop environment; and ``debian-13-minimal``. This page is about the “full” templates. For the minimal version, please see the :doc:`Minimal templates </user/templates/minimal-templates>` page.
+The Debian :term:`template` is an officially :ref:`supported <user/downloading-installing-upgrading/supported-releases:templates>` template in Qubes OS. The current supported versions are Debian 13 ("trixie") and Debian 14 ("forky"). **This page is about the "full" Debian templates** (with a name ending in ``-13``, ``-xfce`` or ``-gnome``). For the minimal version, please see the :doc:`Minimal templates </user/templates/minimal-templates>` page.
+
+.. versionchanged:: Qubes 4.3 and Debian 14
+
+   Starting with Debian 14 (in Qubes 4.3), the Gnome template is named :samp:`debian-{XX}-gnome` where :samp:`{XX}` is the version number. It was previously named :samp:`debian-{XX}`.
 
 Installing
 ----------

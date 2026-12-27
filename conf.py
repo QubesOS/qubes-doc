@@ -175,8 +175,6 @@ if os.environ.get('READTHEDOCS_VERSION') == 'development':
 """
 
 rst_epilog = f"""
-.. |debian-codename| replace:: trixie
-.. |debian-version| replace:: 13
 .. |qubes-logo-icon| image:: /attachment/icons/128x128/apps/qubes-logo-icon.png
    :height: 1em
    :class: no-scaled-link
