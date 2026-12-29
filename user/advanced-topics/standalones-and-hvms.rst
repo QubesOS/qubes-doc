@@ -153,7 +153,7 @@ Even though we do have a small DHCP server that runs inside the HVM’s untruste
 In order to manually configure networking in a qube, one should first find out the IP/netmask/gateway assigned to the particular qube by Qubes. This can be seen, e.g., in the Qube Manager in the qube’s properties:
 
 .. figure:: /attachment/doc/r4.0-manager-networking-config.png
-   :alt: r4.0-manager-networking-config.png
+   :alt: Basic tab of a qube's Settings window, with a Networking section listing IP 10.137.0.122, netmask 255.255.255.255, gateway 10.137.0.14, and virtual DNS 10.139.1.1 and 10.139.1.2
 
 
 
@@ -359,7 +359,7 @@ HVMs (including Windows qubes) can be :doc:`assigned PCI devices </user/how-to-g
 One problem at the moment, however, is that after the whole system gets suspended into S3 sleep and subsequently resumed, some attached devices may stop working and should be restarted within the qube. This can be achieved under a Windows HVM by opening the Device Manager, selecting the actual device (such as a USB controller), ‘Disabling’ the device, and then ‘Enabling’ the device again. This is illustrated in the screenshot below:
 
 .. figure:: /attachment/doc/r2b1-win7-usb-disable.png
-   :alt: r2b1-win7-usb-disable.png
+   :alt: Windows 7 Device Manager with a USB host controller selected and Disable highlighted in its right-click menu
 
 
 
