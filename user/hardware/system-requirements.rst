@@ -19,7 +19,7 @@ Minimum
 
 
 
-- **Memory:** 6 GB RAM
+- **Memory:** 8 GB RAM
 
 - **Storage:** 32 GB free space
 
