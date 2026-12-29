@@ -141,9 +141,11 @@ Emergency recovery instructions
 
    .. code:: console
 
+         [user@restore ~]$ tmp=$(mktemp)
          [user@restore ~]$ echo "$backup_id!qubes.xml.000!$backup_pass" |\
-             scrypt dec -P qubes.xml.000.enc | gzip -d | tar -xv
+             scrypt dec -P qubes.xml.000.enc "$tmp" && gzip -d < "$tmp" | tar -xv
          qubes.xml
+         [user@restore ~]$ rm "$tmp"
 
 
 
@@ -192,11 +194,13 @@ Emergency recovery instructions
 
    .. code:: console
 
+         [user@restore ~]$ tmp=$(mktemp)
          [user@restore ~]$ find vm123/ -name 'private.img.*.enc' | sort -V | while read f_enc; do \
              f_dec=${f_enc%.enc}; \
-             echo "$backup_id!$f_dec!$backup_pass" | scrypt dec -P $f_enc || break; \
+             echo "$backup_id!$f_dec!$backup_pass" | scrypt dec -P $f_enc "$tmp" && cat "$tmp" || break; \
              done | gzip -d | tar -xv
          vm123/private.img
+         [user@restore ~]$ rm "$tmp"
 
 
    If this pipeline fails, it is likely that the backup is corrupted or has been tampered with.
