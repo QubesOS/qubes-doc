@@ -310,7 +310,7 @@ Creating a Python environment with venv
 
    .. code-block:: console
 
-      $ sudo apt install git python3-dev python3.11-venv
+      $ sudo apt install git python3-dev python3.13-venv
       $ git clone https://github.com/QubesOS/qubes-doc.git
       $ cd qubes-doc
 
@@ -377,8 +377,7 @@ Building the documentation from venv
       (.venv) $ sphinx-build -v -b html . _build/html
 
 
-   The build command specifies the source directory (:file:`qubes-doc`), the output directory (:file:`_build/html`), and the builder (`html`).
-   The build command will process all source files in the :file:`qubes-doc` directory, generate HTML output in the :file:`_build/html` directory, and print detailed build information to the console.
+   This will process all source files in the :file:`qubes-doc` directory, generate HTML output in the :file:`_build/html` directory, and print detailed build information to the console.
    Pay attention to errors and warning in the output!
    Please do not introduce any new warnings and fix all errors.
 
