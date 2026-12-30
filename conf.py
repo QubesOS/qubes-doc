@@ -103,7 +103,7 @@ html_theme_options = {
   'sticky_navigation': False,
 }
 
-html_baseurl = os.environ.get("READTHEDOCS_CANONICAL_URL", "/")
+html_baseurl = "https://doc.qubes-os.org/en/latest/"
 
 html_static_path = ['_static']
 html_css_files = ['css/custom.css']
