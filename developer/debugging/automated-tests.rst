@@ -167,7 +167,7 @@ You might even almost complete test names and shell expansion:
 Example test run:
 
 .. figure:: /attachment/doc/snapshot-tests2.png
-   :alt: snapshot-tests2.png
+   :alt: Terminal output of a Qubes test run, listing each test with its result: mostly ok, with some skipped or FAIL
 
 
 
@@ -474,7 +474,7 @@ Looking for patterns in tests
 In order to better visualize patterns in tests the `openqa_investigator <https://github.com/QubesOS/openqa-tests-qubesos/blob/master/utils/openqa_investigator.py>`__ script can be used. It feeds off of the openQA test data to make graph plots. Here is an example:
 
 .. figure:: /attachment/doc/openqa-investigator-splitgpg-example.png
-   :alt: openqa-investigator-splitgpg-example.png
+   :alt: Scatter plot titled "Failure By Error", with openQA jobs on the horizontal axis, error messages on the vertical axis, and dots colored by template
 
 
 
