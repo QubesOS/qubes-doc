@@ -56,7 +56,7 @@ There are two reasons that ``WINDOW_DUMP`` is preferred over ``MFNDUMP``:
 Currently, using ``WINDOW_DUMP`` does come at a performance cost, because the AppVM’s X server must copy the pages from the application to the gntalloc-allocated memory. This will be solved by future improvements to gntalloc, which will allow exporting *any* page via gntalloc, including memory shared by another process.
 
 .. figure:: /attachment/doc/gui.png
-   :alt: gui.png
+   :alt: Diagram of the GUI path: in the AppVM, a GUI app connects to Xorg, which connects to qubes_gui; a vchan link joins qubes_gui to qubes_guid in Dom0, which connects to the Dom0 Xorg and its shmoverride component
 
 Security markers on dom0 windows
 --------------------------------

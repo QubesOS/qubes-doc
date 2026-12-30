@@ -17,7 +17,7 @@ Increasing the size of Disk Images
 There are several disk images which can be easily extended, but pay attention to the overall consumed space of your sparse/thin disk images. In most cases, the GUI tool Qube Settings (available for every qube from the Start menu, and also in the Qube Manager) will allow you to easily increase maximum disk image size.
 
 .. figure:: /attachment/doc/r4.0-vm-settings-disk-image.png
-   :alt: vm-settings-disk-image.png
+   :alt: Basic tab of a qube's Settings window, with the maximum sizes for private and system storage outlined in red under Disk storage
 
 
 

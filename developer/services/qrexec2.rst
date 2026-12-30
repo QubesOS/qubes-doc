@@ -243,7 +243,7 @@ All the pieces together at work
 The VM-VM channels in Qubes R2 are made via “gluing” two VM-Dom0 and Dom0-VM vchan connections:
 
 .. figure:: /attachment/doc/qrexec2-internals.png
-   :alt: qrexec2-internals.png
+   :alt: Diagram of Qubes RPC: an RPC client in srcVM reaches an RPC server in dstVM through a qrexec agent in each VM, vchan links to two qrexec daemons in dom0, and two qrexec_client processes joining those daemons
 
 
 
