@@ -355,7 +355,9 @@ In dom0:
 
    .. code:: text
 
-         DISPLAY=:0 xfce4-screensaver-command -lock
+         #!/bin/sh
+         DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus DISPLAY=:0 xfce4-screensaver-command --lock
+
 
 
 
