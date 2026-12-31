@@ -25,5 +25,8 @@ Append ``qubes.skip_autostart`` to the end of this line (generally after the ``r
 Press ``Ctrl+X`` to boot with the edited GRUB entry. The boot will proceed as usual from here, except that no qube will be autostarted.
 
 .. |grub1.png| image:: /attachment/doc/grub1.png
+   :alt: GRUB boot menu titled "Select Operating System", with "Qubes, with Xen hypervisor" selected
 .. |grub2.png| image:: /attachment/doc/grub2.png
+   :alt: GRUB editor with the cursor at the start of the module2 line that loads /vmlinuz
 .. |grub3.png| image:: /attachment/doc/grub3.png
+   :alt: GRUB editor with qubes.skip_autostart added to the end of the module2 line, after rhgb quiet
