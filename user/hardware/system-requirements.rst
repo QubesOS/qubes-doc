@@ -89,6 +89,8 @@ We recommend consulting these resources when selecting hardware for Qubes OS:
 
 - `Hardware compatibility list (HCL) <https://www.qubes-os.org/hcl/>`__ — community test results, neither recommended nor disrecommended
 
+- `Linux Vendor Firmware Service (LVFS) / fwupd <https://fwupd.org/>`__ — check whether your specific computer model receives timely firmware updates through LVFS for built-in firmware update support in Qubes OS
+
 
 
 Important Notes
