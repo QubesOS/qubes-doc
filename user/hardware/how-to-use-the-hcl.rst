@@ -25,6 +25,8 @@ If using the list to make a purchasing decision, we recommend that you choose ha
 
 - and general machine compatibility (green columns in Qubes version, dom0 kernel, remarks).
 
+- and firmware update support on the `Linux Vendor Firmware Service (LVFS / fwupd) <https://fwupd.org/>`__ if you rely on built-in firmware updates.
+
 
 
 Also see :doc:`Certified Hardware </user/hardware/certified-hardware/certified-hardware>`.
